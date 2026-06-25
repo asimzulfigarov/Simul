@@ -1,0 +1,11 @@
+{
+  "name": "cyclist_overtake_reaction",
+  "description": "Cyclist swerves when ego overtakes with low lateral clearance",
+  "duration_seconds": 8.0,
+  "time_step": 0.1,
+  "ego_initial_state": {"pose": {"x": -5.0, "y": 0.8, "yaw": 0.0}, "velocity": {"vx": 7.0, "vy": 0.0}, "acceleration": 0.0},
+  "ego_behavior": {"type": "constant_velocity"},
+  "scene": {"crosswalks": [], "corridors": [], "static_obstacles": []},
+  "agents": [{"id": 1, "type": "cyclist", "initial_pose": {"x": 0.0, "y": 0.0, "yaw": 0.0}, "initial_velocity": {"vx": 4.0, "vy": 0.0}, "preferred_speed": 4.0, "max_speed": 6.0, "goal": {"x": 30.0, "y": 0.0}}],
+  "success_criteria": {"no_collision": true, "min_clearance_meters": 0.5}
+}

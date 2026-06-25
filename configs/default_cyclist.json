@@ -1,0 +1,16 @@
+{
+  "agent_type": "cyclist",
+  "preferred_speed": 4.0,
+  "max_speed": 6.0,
+  "radius": 0.5,
+  "comfort_distance": 3.0,
+  "speed_variance": 0.2,
+  "reaction_time": 0.2,
+  "ego_response": {
+    "force_strength": 2.5,
+    "force_range": 10.0,
+    "overtake_swerve_threshold": 1.5,
+    "max_lateral_swerve": 0.8,
+    "swerve_smoothing_time": 1.0
+  }
+}

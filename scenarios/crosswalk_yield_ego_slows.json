@@ -1,0 +1,11 @@
+{
+  "name": "crosswalk_yield_ego_slows",
+  "description": "Ego decelerates to a stop at the crosswalk",
+  "duration_seconds": 15.0,
+  "time_step": 0.1,
+  "ego_initial_state": {"pose": {"x": -8.0, "y": 0.0, "yaw": 0.0}, "velocity": {"vx": 4.0, "vy": 0.0}, "acceleration": -1.5},
+  "ego_behavior": {"type": "decelerate_to_stop"},
+  "scene": {"crosswalks": [{"center": {"x": 0.0, "y": 0.0}, "width": 4.0, "length": 6.0, "heading": 1.5708}], "corridors": [], "static_obstacles": []},
+  "agents": [{"id": 1, "type": "pedestrian", "initial_pose": {"x": 0.0, "y": -4.0, "yaw": 1.5708}, "initial_velocity": {"vx": 0.0, "vy": 1.2}, "preferred_speed": 1.2, "goal": {"x": 0.0, "y": 4.0}}],
+  "success_criteria": {"no_collision": true, "pedestrian_crosses": true, "min_clearance_meters": 0.5}
+}

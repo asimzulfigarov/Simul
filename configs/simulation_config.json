@@ -1,0 +1,7 @@
+{
+  "time_step": 0.1,
+  "max_steps": 300,
+  "collision_threshold": 0.5,
+  "record_full_trajectories": true,
+  "enable_visualization": false
+}

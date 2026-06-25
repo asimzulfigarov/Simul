@@ -1,0 +1,3 @@
+build:release --cxxopt=-O3
+build:debug --cxxopt=-O0 --cxxopt=-g
+test --test_output=errors

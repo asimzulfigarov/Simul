@@ -1,0 +1,11 @@
+{
+  "name": "narrow_corridor_negotiation",
+  "description": "Pedestrian yields laterally in a narrow corridor",
+  "duration_seconds": 10.0,
+  "time_step": 0.1,
+  "ego_initial_state": {"pose": {"x": -6.0, "y": 0.0, "yaw": 0.0}, "velocity": {"vx": 2.0, "vy": 0.0}, "acceleration": 0.0},
+  "ego_behavior": {"type": "constant_velocity"},
+  "scene": {"crosswalks": [], "corridors": [{"start": {"x": -8.0, "y": 0.0}, "end": {"x": 8.0, "y": 0.0}, "width": 2.5}], "static_obstacles": []},
+  "agents": [{"id": 1, "type": "pedestrian", "initial_pose": {"x": 4.0, "y": 0.2, "yaw": 3.1416}, "initial_velocity": {"vx": -1.0, "vy": 0.0}, "preferred_speed": 1.0, "goal": {"x": -6.0, "y": 0.2}}],
+  "success_criteria": {"no_collision": true, "min_clearance_meters": 0.5}
+}

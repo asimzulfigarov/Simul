@@ -1,0 +1,64 @@
+# Bazel / build outputs
+bazel-*
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+*.gch
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config / secrets
+.env
+.env.*
+*.local
+
+# Test / coverage output
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Temporary files
+/tmp/
+*.tmp
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "multi_agent_intersection",
+  "description": "Three pedestrians react independently at an urban intersection",
+  "duration_seconds": 12.0,
+  "time_step": 0.1,
+  "ego_initial_state": {"pose": {"x": -6.0, "y": -2.0, "yaw": 0.35}, "velocity": {"vx": 3.0, "vy": 1.0}, "acceleration": 0.0},
+  "ego_behavior": {"type": "constant_velocity"},
+  "scene": {"crosswalks": [{"center": {"x": 0.0, "y": 0.0}, "width": 5.0, "length": 7.0, "heading": 1.5708}], "corridors": [], "static_obstacles": []},
+  "agents": [
+    {"id": 1, "type": "pedestrian", "initial_pose": {"x": -1.5, "y": -4.0, "yaw": 1.5708}, "initial_velocity": {"vx": 0.0, "vy": 1.2}, "preferred_speed": 1.2, "goal": {"x": -1.5, "y": 4.0}},
+    {"id": 2, "type": "pedestrian", "initial_pose": {"x": 2.0, "y": 4.0, "yaw": -1.5708}, "initial_velocity": {"vx": 0.0, "vy": -1.1}, "preferred_speed": 1.1, "goal": {"x": 2.0, "y": -4.0}},
+    {"id": 3, "type": "pedestrian", "initial_pose": {"x": -4.0, "y": 1.0, "yaw": 0.0}, "initial_velocity": {"vx": 1.0, "vy": 0.0}, "preferred_speed": 1.0, "goal": {"x": 4.0, "y": 1.0}}
+  ],
+  "success_criteria": {"no_collision": true, "min_clearance_meters": 0.5}
+}

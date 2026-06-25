@@ -1,0 +1,22 @@
+{
+  "agent_type": "pedestrian",
+  "preferred_speed": 1.2,
+  "max_speed": 2.0,
+  "radius": 0.3,
+  "comfort_distance": 2.0,
+  "speed_variance": 0.15,
+  "reaction_time": 0.3,
+  "reaction_time_variance": 0.1,
+  "social_force": {
+    "strength": 2.0,
+    "range": 3.0
+  },
+  "ego_response": {
+    "force_strength": 3.0,
+    "force_range": 5.0,
+    "hesitation_distance": 4.0,
+    "crossing_commitment_distance": 1.5,
+    "yielding_speed_threshold": 0.3,
+    "approach_speed_threshold": 3.0
+  }
+}
