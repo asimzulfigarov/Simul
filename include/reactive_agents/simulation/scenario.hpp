@@ -20,6 +20,8 @@ struct Scenario {
   std::vector<AgentState> agents;
   bool require_no_collision{true};
   double min_clearance_meters{0.5};
+  bool require_pedestrian_crosses{false};
+  double max_hesitation_time{-1.0};
 };
 
 class ScenarioLoader {

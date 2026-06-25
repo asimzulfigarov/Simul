@@ -59,6 +59,11 @@ Scenario ScenarioLoader::loadFromJsonFile(const std::string& path) {
     }
   }
   if (!file) {
+    if (const char* workspace = std::getenv("BUILD_WORKSPACE_DIRECTORY")) {
+      file.open(std::string(workspace) + "/" + path);
+    }
+  }
+  if (!file) {
     throw std::runtime_error("failed to open scenario: " + path);
   }
   nlohmann::json json;
@@ -107,6 +112,8 @@ Scenario ScenarioLoader::loadFromJsonFile(const std::string& path) {
   const auto criteria = json.value("success_criteria", nlohmann::json::object());
   scenario.require_no_collision = criteria.value("no_collision", true);
   scenario.min_clearance_meters = criteria.value("min_clearance_meters", 0.5);
+  scenario.require_pedestrian_crosses = criteria.value("pedestrian_crosses", false);
+  scenario.max_hesitation_time = criteria.value("max_hesitation_time", -1.0);
   return scenario;
 }
 

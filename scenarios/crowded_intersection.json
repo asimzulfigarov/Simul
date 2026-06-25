@@ -1,0 +1,16 @@
+{
+  "name": "crowded_intersection",
+  "description": "Four pedestrians cross from all directions while ego approaches from the west.",
+  "duration_seconds": 24.0,
+  "time_step": 0.1,
+  "ego_initial_state": {"pose": {"x": -8.0, "y": 0.0, "yaw": 0.0}, "velocity": {"vx": 4.0, "vy": 0.0}, "acceleration": 0.0},
+  "ego_behavior": {"type": "constant_velocity"},
+  "scene": {"crosswalks": [{"center": {"x": 0.0, "y": 0.0}, "width": 7.0, "length": 7.0, "heading": 1.5708}], "corridors": [], "static_obstacles": []},
+  "agents": [
+    {"id": 1, "type": "pedestrian", "initial_pose": {"x": -2.5, "y": -4.5, "yaw": 1.5708}, "initial_velocity": {"vx": 0.0, "vy": 1.1}, "preferred_speed": 1.1, "goal": {"x": -2.5, "y": 4.5}},
+    {"id": 2, "type": "pedestrian", "initial_pose": {"x": 2.5, "y": 4.5, "yaw": -1.5708}, "initial_velocity": {"vx": 0.0, "vy": -1.1}, "preferred_speed": 1.1, "goal": {"x": 2.5, "y": -4.5}},
+    {"id": 3, "type": "pedestrian", "initial_pose": {"x": -4.5, "y": 2.5, "yaw": 0.0}, "initial_velocity": {"vx": 1.0, "vy": 0.0}, "preferred_speed": 1.0, "goal": {"x": 4.5, "y": 2.5}},
+    {"id": 4, "type": "pedestrian", "initial_pose": {"x": 4.5, "y": -2.5, "yaw": 3.1416}, "initial_velocity": {"vx": -1.0, "vy": 0.0}, "preferred_speed": 1.0, "goal": {"x": -4.5, "y": -2.5}}
+  ],
+  "success_criteria": {"no_collision": true, "pedestrian_crosses": true, "min_clearance_meters": 0.5, "max_hesitation_time": 16.0}
+}

@@ -35,6 +35,27 @@ cc_test(
     deps = ["//:reactive_agents", "@googletest//:gtest_main"],
 )
 
+cc_test(
+    name = "demo_runner_test",
+    srcs = ["demo_runner_test.cpp"],
+    deps = ["//:reactive_agents", "@googletest//:gtest_main"],
+    data = ["//scenarios:all_scenarios"],
+)
+
+cc_test(
+    name = "baseline_comparison_test",
+    srcs = ["baseline_comparison_test.cpp"],
+    deps = ["//:reactive_agents", "@googletest//:gtest_main"],
+    data = ["//scenarios:all_scenarios"],
+)
+
+cc_test(
+    name = "latency_test",
+    srcs = ["latency_test.cpp"],
+    deps = ["//:reactive_agents", "@googletest//:gtest_main"],
+    data = ["//scenarios:all_scenarios"],
+)
+
 test_suite(
     name = "all_integration_tests",
     tests = [
@@ -42,5 +63,8 @@ test_suite(
         ":corridor_scenario_test",
         ":multi_agent_test",
         ":full_simulation_test",
+        ":demo_runner_test",
+        ":baseline_comparison_test",
+        ":latency_test",
     ],
 )

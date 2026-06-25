@@ -34,6 +34,20 @@ cc_test(
     deps = ["//:reactive_agents", "@googletest//:gtest_main"],
 )
 
+cc_test(
+    name = "simulation_log_test",
+    srcs = ["simulation_log_test.cpp"],
+    deps = ["//:reactive_agents", "@googletest//:gtest_main"],
+    data = ["//scenarios:all_scenarios"],
+)
+
+cc_test(
+    name = "scenario_validation_test",
+    srcs = ["scenario_validation_test.cpp"],
+    deps = ["//:reactive_agents", "@googletest//:gtest_main"],
+    data = ["//scenarios:all_scenarios"],
+)
+
 test_suite(
     name = "all_unit_tests",
     tests = [
@@ -43,5 +57,7 @@ test_suite(
         ":cyclist_behavior_test",
         ":trajectory_test",
         ":agent_registry_test",
+        ":simulation_log_test",
+        ":scenario_validation_test",
     ],
 )

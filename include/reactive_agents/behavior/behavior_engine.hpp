@@ -7,6 +7,7 @@
 namespace ra {
 
 struct BehaviorConfig {
+  bool use_reactive_behavior{true};
   double preferred_speed{1.2};
   double max_speed{2.0};
   double cyclist_preferred_speed{4.0};

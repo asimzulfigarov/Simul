@@ -1,0 +1,8 @@
+scenario,collisions,minimum_clearance,hesitations,crossings,average_update_latency_us,passed
+crosswalk_yield,0,3.27102,16,1,2.89867,true
+crosswalk_yield_ego_slows,0,3.5828,0,1,2.57133,true
+narrow_corridor_negotiation,0,0.50308,0,0,2.328,true
+cyclist_overtake_reaction,0,2.48087,0,1,2.5125,true
+multi_agent_intersection,0,2.26763,46,3,3.23306,true
+crowded_intersection,0,2.57664,62,4,2.52698,true
+cyclist_narrow_pass,0,2.26947,0,1,2.40333,true

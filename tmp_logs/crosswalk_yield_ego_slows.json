@@ -1,0 +1,3622 @@
+{
+  "duration": 15.0,
+  "frames": [
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.88,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.85,
+      "ego_vx": 3.85,
+      "ego_vy": 0.0,
+      "ego_x": -8.0,
+      "ego_y": 0.0,
+      "time": 0.0
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.76,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.7,
+      "ego_vx": 3.7,
+      "ego_vy": 0.0,
+      "ego_x": -7.615,
+      "ego_y": 0.0,
+      "time": 0.1
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.6399999999999997,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.5500000000000003,
+      "ego_vx": 3.5500000000000003,
+      "ego_vy": 0.0,
+      "ego_x": -7.245,
+      "ego_y": 0.0,
+      "time": 0.2
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.5199999999999996,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.4000000000000004,
+      "ego_vx": 3.4000000000000004,
+      "ego_vy": 0.0,
+      "ego_x": -6.89,
+      "ego_y": 0.0,
+      "time": 0.30000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.3999999999999995,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.2500000000000004,
+      "ego_vx": 3.2500000000000004,
+      "ego_vy": 0.0,
+      "ego_x": -6.55,
+      "ego_y": 0.0,
+      "time": 0.4
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.2799999999999994,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 3.1000000000000005,
+      "ego_vx": 3.1000000000000005,
+      "ego_vy": 0.0,
+      "ego_x": -6.225,
+      "ego_y": 0.0,
+      "time": 0.5
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.1599999999999993,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.9500000000000006,
+      "ego_vx": 2.9500000000000006,
+      "ego_vy": 0.0,
+      "ego_x": -5.914999999999999,
+      "ego_y": 0.0,
+      "time": 0.6
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -3.039999999999999,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.8000000000000007,
+      "ego_vx": 2.8000000000000007,
+      "ego_vy": 0.0,
+      "ego_x": -5.619999999999999,
+      "ego_y": 0.0,
+      "time": 0.7
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -2.919999999999999,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.650000000000001,
+      "ego_vx": 2.650000000000001,
+      "ego_vy": 0.0,
+      "ego_x": -5.339999999999999,
+      "ego_y": 0.0,
+      "time": 0.7999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -2.799999999999999,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.500000000000001,
+      "ego_vx": 2.500000000000001,
+      "ego_vy": 0.0,
+      "ego_x": -5.074999999999999,
+      "ego_y": 0.0,
+      "time": 0.8999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -2.679999999999999,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.350000000000001,
+      "ego_vx": 2.350000000000001,
+      "ego_vy": 0.0,
+      "ego_x": -4.824999999999999,
+      "ego_y": 0.0,
+      "time": 0.9999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -2.5599999999999987,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.200000000000001,
+      "ego_vx": 2.200000000000001,
+      "ego_vy": 0.0,
+      "ego_x": -4.589999999999999,
+      "ego_y": 0.0,
+      "time": 1.0999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2,
+          "type": "pedestrian",
+          "vx": 0.0,
+          "vy": 1.2,
+          "x": 0.0,
+          "y": -2.4399999999999986,
+          "yaw": 1.5707963267948966
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 2.050000000000001,
+      "ego_vx": 2.050000000000001,
+      "ego_vy": 0.0,
+      "ego_x": -4.369999999999999,
+      "ego_y": 0.0,
+      "time": 1.2
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.146496056729735,
+          "type": "pedestrian",
+          "vx": 0.09857678664870599,
+          "vy": 1.1422503338720666,
+          "x": 0.0098576786648706,
+          "y": -2.325774966612792,
+          "yaw": 1.4847091132152166
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.9000000000000012,
+      "ego_vx": 1.9000000000000012,
+      "ego_vy": 0.0,
+      "ego_x": -4.164999999999999,
+      "ego_y": 0.0,
+      "time": 1.3
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1086527140467899,
+          "type": "pedestrian",
+          "vx": 0.18145555119982099,
+          "vy": 1.0937023010408646,
+          "x": 0.0280032337848527,
+          "y": -2.2164047365087054,
+          "yaw": 1.4063844875434843
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.7500000000000013,
+      "ego_vx": 1.7500000000000013,
+      "ego_vy": 0.0,
+      "ego_x": -3.974999999999999,
+      "ego_y": 0.0,
+      "time": 1.4000000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0824662491588404,
+          "type": "pedestrian",
+          "vx": 0.25126837415648073,
+          "vy": 1.0528995131145078,
+          "x": 0.05313007120050077,
+          "y": -2.1111147851972545,
+          "yaw": 1.336533688131184
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.6000000000000014,
+      "ego_vx": 1.6000000000000014,
+      "ego_vy": 0.0,
+      "ego_x": -3.799999999999999,
+      "ego_y": 0.0,
+      "time": 1.5000000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0648958170301532,
+          "type": "pedestrian",
+          "vx": 0.3101607289099223,
+          "vy": 1.0187263731593401,
+          "x": 0.084146144091493,
+          "y": -2.0092421478813205,
+          "yaw": 1.2752534597325402
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.4500000000000015,
+      "ego_vx": 1.4500000000000015,
+      "ego_vy": 0.0,
+      "ego_x": -3.639999999999999,
+      "ego_y": 0.0,
+      "time": 1.6000000000000003
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0536985489667041,
+          "type": "pedestrian",
+          "vx": 0.3598796096147683,
+          "vy": 0.9903369621891631,
+          "x": 0.12013410505296983,
+          "y": -1.9102084516624043,
+          "yaw": 1.22224198535309
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.3000000000000016,
+      "ego_vx": 1.3000000000000016,
+      "ego_vy": 0.0,
+      "ego_x": -3.4949999999999988,
+      "ego_y": 0.0,
+      "time": 1.7000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0472598586140627,
+          "type": "pedestrian",
+          "vx": 0.40184286439477257,
+          "vy": 0.967096439761491,
+          "x": 0.1603183914924471,
+          "y": -1.8134988076862553,
+          "yaw": 1.1769870975685113
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.1500000000000017,
+      "ego_vx": 1.1500000000000017,
+      "ego_vy": 0.0,
+      "ego_x": -3.3649999999999984,
+      "ego_y": 0.0,
+      "time": 1.8000000000000005
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0444381783724697,
+          "type": "pedestrian",
+          "vx": 0.43719356598186165,
+          "vy": 0.9485319679937343,
+          "x": 0.20403774809063324,
+          "y": -1.718645610886882,
+          "yaw": 1.1389018192471563
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 1.0000000000000018,
+      "ego_vx": 1.0000000000000018,
+      "ego_vy": 0.0,
+      "ego_x": -3.2499999999999982,
+      "ego_y": 0.0,
+      "time": 1.9000000000000006
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0444335811762655,
+          "type": "pedestrian",
+          "vx": 0.4668427114229953,
+          "vy": 0.9342908477984276,
+          "x": 0.2507220192329328,
+          "y": -1.6252165261070393,
+          "yaw": 1.107407953304799
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.8500000000000018,
+      "ego_vx": 0.8500000000000018,
+      "ego_vy": 0.0,
+      "ego_x": -3.149999999999998,
+      "ego_y": 0.0,
+      "time": 2.0000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0466823189831391,
+          "type": "pedestrian",
+          "vx": 0.49150316017478324,
+          "vy": 0.9241041718389346,
+          "x": 0.2998723352504111,
+          "y": -1.5328061089231457,
+          "yaw": 1.0819790720917466
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.7000000000000017,
+      "ego_vx": 0.7000000000000017,
+      "ego_vy": 0.0,
+      "ego_x": -3.0649999999999977,
+      "ego_y": 0.0,
+      "time": 2.1000000000000005
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0507753093389978,
+          "type": "pedestrian",
+          "vx": 0.5117174223371667,
+          "vy": 0.9177548857909025,
+          "x": 0.3510440774841278,
+          "y": -1.4410306203440555,
+          "yaw": 1.062155784021045
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.5500000000000017,
+      "ego_vx": 0.5500000000000017,
+      "ego_vy": 0.0,
+      "ego_x": -2.9949999999999974,
+      "ego_y": 0.0,
+      "time": 2.2000000000000006
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0563971748708076,
+          "type": "pedestrian",
+          "vx": 0.5278816185648353,
+          "vy": 0.915049718789309,
+          "x": 0.40383223934061135,
+          "y": -1.3495256484651246,
+          "yaw": 1.0475439810647247
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.4000000000000017,
+      "ego_vx": 0.4000000000000017,
+      "ego_vy": 0.0,
+      "ego_x": -2.9399999999999973,
+      "ego_y": 0.0,
+      "time": 2.3000000000000007
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0632824130798417,
+          "type": "pedestrian",
+          "vx": 0.5402675768228683,
+          "vy": 0.9157949745433402,
+          "x": 0.4578589970228982,
+          "y": -1.2579461510107905,
+          "yaw": 1.037803898233456
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.25000000000000167,
+      "ego_vx": 0.25000000000000167,
+      "ego_vy": 0.0,
+      "ego_x": -2.8999999999999972,
+      "ego_y": 0.0,
+      "time": 2.400000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.07118576394314,
+          "type": "pedestrian",
+          "vx": 0.5490445552357843,
+          "vy": 0.9197766126839647,
+          "x": 0.5127634525464766,
+          "y": -1.165968489742394,
+          "yaw": 1.0326353920225309
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.10000000000000164,
+      "ego_vx": 0.10000000000000164,
+      "ego_vy": 0.0,
+      "ego_x": -2.874999999999997,
+      "ego_y": 0.0,
+      "time": 2.500000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0798643477719432,
+          "type": "pedestrian",
+          "vx": 0.5543014721723201,
+          "vy": 0.9267453196733841,
+          "x": 0.5681935997637086,
+          "y": -1.0732939577750558,
+          "yaw": 1.0317630587089277
+        }
+      ],
+      "ego_decelerating": true,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 2.600000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0890428085884396,
+          "type": "pedestrian",
+          "vx": 0.5561848474049257,
+          "vy": 0.9363079912375822,
+          "x": 0.6238120845042012,
+          "y": -0.9796631586512975,
+          "yaw": 1.03478613968297
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 2.700000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0984405018253864,
+          "type": "pedestrian",
+          "vx": 0.5550378059903306,
+          "vy": 0.9478948095500087,
+          "x": 0.6793158651032343,
+          "y": -0.8848736776962967,
+          "yaw": 1.0410711589541162
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 2.800000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1078582787308433,
+          "type": "pedestrian",
+          "vx": 0.5511529754755919,
+          "vy": 0.9610308857559515,
+          "x": 0.7344311626507934,
+          "y": -0.7887705891207015,
+          "yaw": 1.050088687426127
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 2.9000000000000012
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1171541937568088,
+          "type": "pedestrian",
+          "vx": 0.5447810519568357,
+          "vy": 0.975318972468612,
+          "x": 0.788909267846477,
+          "y": -0.6912386918738403,
+          "yaw": 1.0613995200624144
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.0000000000000013
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1262265918591072,
+          "type": "pedestrian",
+          "vx": 0.5361378980863231,
+          "vy": 0.9904254088249956,
+          "x": 0.8425230576551093,
+          "y": -0.5921961509913408,
+          "yaw": 1.0746410021405721
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.1000000000000014
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.135002346485604,
+          "type": "pedestrian",
+          "vx": 0.5254104238940193,
+          "vy": 1.006068691984466,
+          "x": 0.8950641000445112,
+          "y": -0.49158928179289424,
+          "yaw": 1.0895145605946037
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.2000000000000015
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.143428668166168,
+          "type": "pedestrian",
+          "vx": 0.5127614550323419,
+          "vy": 1.0220101806818622,
+          "x": 0.9463402455477454,
+          "y": -0.38938826372470803,
+          "yaw": 1.1057748316258893
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.3000000000000016
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1514673794845443,
+          "type": "pedestrian",
+          "vx": 0.49833375667845226,
+          "vy": 1.0380465273636554,
+          "x": 0.9961736212155906,
+          "y": -0.2855836109883425,
+          "yaw": 1.1232204317108139
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.4000000000000017
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1590908912401816,
+          "type": "pedestrian",
+          "vx": 0.48225335243332645,
+          "vy": 1.0540035095875042,
+          "x": 1.0443989564589233,
+          "y": -0.18018326002959206,
+          "yaw": 1.14168625606715
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.5000000000000018
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.166279352002934,
+          "type": "pedestrian",
+          "vx": 0.46463225436014044,
+          "vy": 1.0697309919398417,
+          "x": 1.0908621818949373,
+          "y": -0.07321016083560788,
+          "yaw": 1.16103712364822
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.600000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1730186077650333,
+          "type": "pedestrian",
+          "vx": 0.44557070148665096,
+          "vy": 1.0850987992527275,
+          "x": 1.1354192520436024,
+          "y": 0.035299719089664866,
+          "yaw": 1.1811625734466706
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.700000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1792987216922455,
+          "type": "pedestrian",
+          "vx": 0.42515898867801244,
+          "vy": 1.099993322403029,
+          "x": 1.1779351509114036,
+          "y": 0.14529905132996776,
+          "yaw": 1.2019726270477677
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.800000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.185112881751186,
+          "type": "pedestrian",
+          "vx": 0.4034789550393064,
+          "vy": 1.114314711081654,
+          "x": 1.2182830464153342,
+          "y": 0.25673052243813316,
+          "yaw": 1.2233943528430937
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 3.900000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1904565772983358,
+          "type": "pedestrian",
+          "vx": 0.38060519038715124,
+          "vy": 1.1279745349444856,
+          "x": 1.2563435654540493,
+          "y": 0.36952797593258174,
+          "yaw": 1.2453690907729653
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.000000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1953269622355,
+          "type": "pedestrian",
+          "vx": 0.35660600942950904,
+          "vy": 1.1408938165692324,
+          "x": 1.2920041663970003,
+          "y": 0.48361735758950497,
+          "yaw": 1.2678502193248793
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.100000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1997223473484675,
+          "type": "pedestrian",
+          "vx": 0.3315442358054512,
+          "vy": 1.1530013575150275,
+          "x": 1.3251585899775455,
+          "y": 0.5989174933410077,
+          "yaw": 1.2908013672027583
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.200000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.203641781565359,
+          "type": "pedestrian",
+          "vx": 0.30547783183052457,
+          "vy": 1.1642322932258635,
+          "x": 1.355706373160598,
+          "y": 0.7153407226635942,
+          "yaw": 1.3141949900748724
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.300000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2070846935651847,
+          "type": "pedestrian",
+          "vx": 0.27846040449343573,
+          "vy": 1.174526824116294,
+          "x": 1.3835524136099415,
+          "y": 0.8327934050752236,
+          "yaw": 1.338011248108048
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.4
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2100505731157163,
+          "type": "pedestrian",
+          "vx": 0.25054161382451723,
+          "vy": 1.183829079402884,
+          "x": 1.4086065749923933,
+          "y": 0.951176313015512,
+          "yaw": 1.3622371328437626
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.5
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2125386768661495,
+          "type": "pedestrian",
+          "vx": 0.22176750610888635,
+          "vy": 1.192086077483735,
+          "x": 1.4307833256032818,
+          "y": 1.0703849207638854,
+          "yaw": 1.3868658027017964
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.6
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.214547746840557,
+          "type": "pedestrian",
+          "vx": 0.19218079147922937,
+          "vy": 1.1992467522332053,
+          "x": 1.4500014047512046,
+          "y": 1.1903095959872059,
+          "yaw": 1.4118960953609885
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.699999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.216075732097626,
+          "type": "pedestrian",
+          "vx": 0.16182108315238064,
+          "vy": 1.2052610187192514,
+          "x": 1.4661835130664427,
+          "y": 1.310835697859131,
+          "yaw": 1.4373321927996172
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.799999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2171195052919586,
+          "type": "pedestrian",
+          "vx": 0.1307251139529888,
+          "vy": 1.2100788547628292,
+          "x": 1.4792560244617416,
+          "y": 1.4318435833354137,
+          "yaw": 1.4631834211860517
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.899999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.217674566422467,
+          "type": "pedestrian",
+          "vx": 0.09892694480578662,
+          "vy": 1.2136493765925709,
+          "x": 1.4891487189423203,
+          "y": 1.5532085209946709,
+          "yaw": 1.489464173369054
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 4.999999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2177347260280234,
+          "type": "pedestrian",
+          "vx": 0.06645817961496495,
+          "vy": 1.2159198877133355,
+          "x": 1.4957945369038168,
+          "y": 1.6748005097660044,
+          "yaw": 1.5161939466754948
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.099999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2172917595702089,
+          "type": "pedestrian",
+          "vx": 0.03334820146165754,
+          "vy": 1.2168348800789728,
+          "x": 1.4991293570499826,
+          "y": 1.7964839977739016,
+          "yaw": 1.5433974933115553
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.1999999999999975
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.216335023759895,
+          "type": "pedestrian",
+          "vx": -0.0003755535373831595,
+          "vy": 1.2163349657822573,
+          "x": 1.4990918016962442,
+          "y": 1.9181174943521273,
+          "yaw": 1.5711050851024468
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.299999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2148510241310404,
+          "type": "pedestrian",
+          "vx": -0.03468726586918344,
+          "vy": 1.2143557157681426,
+          "x": 1.4956230751093258,
+          "y": 2.0395530659289416,
+          "yaw": 1.5993528988172212
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.399999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2128229211995605,
+          "type": "pedestrian",
+          "vx": -0.06956232306919911,
+          "vy": 1.2108263795426046,
+          "x": 1.488666842802406,
+          "y": 2.160635703883202,
+          "yaw": 1.6281835331449508
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.4999999999999964
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.210229959993324,
+          "type": "pedestrian",
+          "vx": -0.10497680269104523,
+          "vy": 1.2056684564847038,
+          "x": 1.4781691625333013,
+          "y": 2.2812025495316726,
+          "yaw": 1.6576466737801556
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.599999999999996
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2070468044960216,
+          "type": "pedestrian",
+          "vx": -0.14090681166508978,
+          "vy": 1.198794085183288,
+          "x": 1.4640784813667924,
+          "y": 2.4010819580500016,
+          "yaw": 1.6877999293485437
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.699999999999996
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.2032427544777973,
+          "type": "pedestrian",
+          "vx": -0.17732763504302856,
+          "vy": 1.1901042122660366,
+          "x": 1.4463457178624897,
+          "y": 2.5200923792766052,
+          "yaw": 1.7187098684365802
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.799999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.198780817128129,
+          "type": "pedestrian",
+          "vx": -0.21421263222121673,
+          "vy": 1.179486496620984,
+          "x": 1.424924454640368,
+          "y": 2.6380410289387037,
+          "yaw": 1.750453297254068
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.899999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.161783640158197,
+          "type": "pedestrian",
+          "vx": -0.3448657031403488,
+          "vy": 1.1094182589703234,
+          "x": 1.3904378843263332,
+          "y": 2.7489828548357362,
+          "yaw": 1.8721797835335805
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 5.999999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1422887469076612,
+          "type": "pedestrian",
+          "vx": -0.454307206293789,
+          "vy": 1.0480594179823048,
+          "x": 1.3450071636969543,
+          "y": 2.8537887966339666,
+          "yaw": 1.9798231388680407
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.099999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1342425174311024,
+          "type": "pedestrian",
+          "vx": -0.5461130050541978,
+          "vy": 0.9941160264572331,
+          "x": 1.2903958631915344,
+          "y": 2.95320039927969,
+          "yaw": 2.073136779582153
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.199999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1332771973387534,
+          "type": "pedestrian",
+          "vx": -0.6232741384698691,
+          "vy": 0.946491708533478,
+          "x": 1.2280684493445475,
+          "y": 3.047849570133038,
+          "yaw": 2.153130643275846
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.299999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1364013873914098,
+          "type": "pedestrian",
+          "vx": -0.6882892030558899,
+          "vy": 0.9042489072273238,
+          "x": 1.1592395290389585,
+          "y": 3.1382744608557704,
+          "yaw": 2.221409435213076
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.399999999999993
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1416523695944176,
+          "type": "pedestrian",
+          "vx": -0.7432440486811606,
+          "vy": 0.8665785694907217,
+          "x": 1.0849151241708426,
+          "y": 3.224932317804843,
+          "yaw": 2.2797301300926454
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.499999999999993
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.147791657317789,
+          "type": "pedestrian",
+          "vx": -0.7898803479133313,
+          "vy": 0.8327753145888942,
+          "x": 1.0059270893795094,
+          "y": 3.3082098492637324,
+          "yaw": 2.3297656057256404
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.5999999999999925
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1540697909273867,
+          "type": "pedestrian",
+          "vx": -0.8296545811336313,
+          "vy": 0.8022159050624468,
+          "x": 0.9229616312661462,
+          "y": 3.388431439769977,
+          "yaw": 2.373007154512535
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.699999999999992
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1600571364529135,
+          "type": "pedestrian",
+          "vx": -0.8637890354932022,
+          "vy": 0.7743391130487063,
+          "x": 0.836582727716826,
+          "y": 3.465865351074848,
+          "yaw": 2.4107452754344156
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.799999999999992
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1655271963384073,
+          "type": "pedestrian",
+          "vx": -0.8933165823481616,
+          "vy": 0.7486248253339374,
+          "x": 0.7472510694820098,
+          "y": 3.5407278336082415,
+          "yaw": 2.4440898040823233
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.8999999999999915
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1703779994576393,
+          "type": "pedestrian",
+          "vx": -0.9191214138277292,
+          "vy": 0.7245691742392733,
+          "x": 0.6553389280992369,
+          "y": 3.613184751032169,
+          "yaw": 2.4740093975210753
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 6.999999999999991
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.174579354709526,
+          "type": "pedestrian",
+          "vx": -0.9419789358609314,
+          "vy": 0.7016497309228829,
+          "x": 0.5611410345131438,
+          "y": 3.683349724124457,
+          "yaw": 2.5013842842368463
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.099999999999991
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.178136028854553,
+          "type": "pedestrian",
+          "vx": -0.9626005756586437,
+          "vy": 0.6792677191114148,
+          "x": 0.4648809769472794,
+          "y": 3.7512764960355987,
+          "yaw": 2.5270788193503915
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.19999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1810571168196928,
+          "type": "pedestrian",
+          "vx": -0.9816962334285263,
+          "vy": 0.6566341587693181,
+          "x": 0.3667113536044268,
+          "y": 3.8169399119125305,
+          "yaw": 2.552061290393346
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.29999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.183314745828263,
+          "type": "pedestrian",
+          "vx": -1.0000887019638165,
+          "vy": 0.6325000995248419,
+          "x": 0.26670248340804514,
+          "y": 3.8801899218650147,
+          "yaw": 2.5776582490818463
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.39999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1739984467754125,
+          "type": "pedestrian",
+          "vx": -0.9494906117822164,
+          "vy": 0.6904635625205097,
+          "x": 0.17175342222982348,
+          "y": 3.949236278117066,
+          "yaw": 2.5128480769119594
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.499999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.1627822440676159,
+          "type": "pedestrian",
+          "vx": -0.9222303074553106,
+          "vy": 0.7082046364786125,
+          "x": 0.07953039148429242,
+          "y": 4.020056741764927,
+          "yaw": 2.4867172656009346
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.599999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 1.0843434748228251,
+          "type": "pedestrian",
+          "vx": -0.9050624536901066,
+          "vy": 0.5972124632919866,
+          "x": -0.01097585388471825,
+          "y": 4.079777988094126,
+          "yaw": 2.558318749040112
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.699999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.7911745891130332,
+          "type": "pedestrian",
+          "vx": -0.6887345066731466,
+          "vy": 0.38936102755139,
+          "x": -0.07984930455203292,
+          "y": 4.118714090849265,
+          "yaw": 2.627057377386588
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.799999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.49119145239232553,
+          "type": "pedestrian",
+          "vx": -0.42635375106823603,
+          "vy": 0.24390883922754178,
+          "x": -0.12248467965885652,
+          "y": 4.143104974772019,
+          "yaw": 2.6219549193202565
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.899999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.19431470201914078,
+          "type": "pedestrian",
+          "vx": -0.15356585108046983,
+          "vy": 0.11906188644028128,
+          "x": -0.1378412647669035,
+          "y": 4.155011163416047,
+          "yaw": 2.4820859041401926
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 7.999999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.09794055892824736,
+          "type": "pedestrian",
+          "vx": 0.09755149250975492,
+          "vy": 0.008721203603673289,
+          "x": -0.12808611551592802,
+          "y": 4.155883283776414,
+          "yaw": 0.08916398206137507
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.099999999999987
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3037785375880794,
+          "type": "pedestrian",
+          "vx": 0.2913975007132843,
+          "vy": -0.08584227674755394,
+          "x": -0.09894636544459959,
+          "y": 4.147299056101659,
+          "yaw": -0.2864845114677395
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.199999999999987
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.46303854559387875,
+          "type": "pedestrian",
+          "vx": 0.42836458295367863,
+          "vy": -0.17580807369576493,
+          "x": -0.056109907149231725,
+          "y": 4.1297182487320825,
+          "yaw": -0.3894541021568555
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.299999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.5681338155104989,
+          "type": "pedestrian",
+          "vx": 0.5001105995089183,
+          "vy": -0.2695652436523446,
+          "x": -0.006098847198339891,
+          "y": 4.102761724366848,
+          "yaw": -0.4943674302716243
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.399999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.6155367379571692,
+          "type": "pedestrian",
+          "vx": 0.4143073169466985,
+          "vy": -0.4552306260560473,
+          "x": 0.03533188449632996,
+          "y": 4.057238661761244,
+          "yaw": -0.8324267435003472
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.499999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.5491982130914118,
+          "type": "pedestrian",
+          "vx": 0.2697275814909772,
+          "vy": -0.47839911062399354,
+          "x": 0.06230464264542768,
+          "y": 4.009398750698844,
+          "yaw": -1.0574101028762857
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.599999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3316783719484493,
+          "type": "pedestrian",
+          "vx": 0.044011453342218454,
+          "vy": -0.32874539448192974,
+          "x": 0.06670578797964952,
+          "y": 3.9765242112506516,
+          "yaw": -1.4377106438622862
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.699999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15597887674561622,
+          "type": "pedestrian",
+          "vx": -0.12490364997413622,
+          "vy": -0.0934263785767307,
+          "x": 0.054215422982235896,
+          "y": 3.9671815733929785,
+          "yaw": -2.499380739737482
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.799999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.276734198539411,
+          "type": "pedestrian",
+          "vx": -0.23884429931488657,
+          "vy": 0.13976844181012762,
+          "x": 0.030330993050747237,
+          "y": 3.981158417573991,
+          "yaw": 2.612136702138899
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.899999999999984
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.4653629495124383,
+          "type": "pedestrian",
+          "vx": -0.32901860283722,
+          "vy": 0.32910398625048565,
+          "x": -0.0025708672329747655,
+          "y": 4.01406881619904,
+          "yaw": 2.3560647523377227
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 8.999999999999984
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.19507031694819582,
+          "type": "pedestrian",
+          "vx": -0.15509416919695587,
+          "vy": 0.11831410412700424,
+          "x": -0.018080284152670354,
+          "y": 4.02590022661174,
+          "yaw": 2.489916033657156
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.099999999999984
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.07865221294142051,
+          "type": "pedestrian",
+          "vx": 0.07791041704826951,
+          "vy": -0.010776711740938055,
+          "x": -0.010289242447843402,
+          "y": 4.024822555437646,
+          "yaw": -0.13744965696903005
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.199999999999983
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.25938549522040794,
+          "type": "pedestrian",
+          "vx": 0.21892037376457466,
+          "vy": -0.13912118847075455,
+          "x": 0.011602794928614064,
+          "y": 4.010910436590571,
+          "yaw": -0.5661054564067753
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.299999999999983
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.19610658666960137,
+          "type": "pedestrian",
+          "vx": 0.06544563282435623,
+          "vy": -0.18486390258625782,
+          "x": 0.018147358211049687,
+          "y": 3.992424046331945,
+          "yaw": -1.2305441661220358
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.399999999999983
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.10940948057831433,
+          "type": "pedestrian",
+          "vx": -0.1035244926607809,
+          "vy": 0.03539934829547661,
+          "x": 0.007794908944971597,
+          "y": 3.9959639811614927,
+          "yaw": 2.8121146165522597
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.499999999999982
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3254125497362275,
+          "type": "pedestrian",
+          "vx": -0.23050263257381565,
+          "vy": 0.22969950784094703,
+          "x": -0.015255354312409968,
+          "y": 4.018933931945587,
+          "yaw": 2.357939644868987
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.599999999999982
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.09350207769213444,
+          "type": "pedestrian",
+          "vx": 0.030954092851664006,
+          "vy": 0.08822971533716126,
+          "x": -0.012159945027243567,
+          "y": 4.027756903479303,
+          "yaw": 1.2333776172761708
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.699999999999982
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.19453690223773706,
+          "type": "pedestrian",
+          "vx": 0.18568317296450887,
+          "vy": -0.058020389606475015,
+          "x": 0.006408372269207322,
+          "y": 4.021954864518656,
+          "yaw": -0.30285738287367714
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.799999999999981
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2365106755273188,
+          "type": "pedestrian",
+          "vx": 0.14617733059713425,
+          "vy": -0.1859287166036618,
+          "x": 0.021026105328920748,
+          "y": 4.00336199285829,
+          "yaw": -0.9045262677773228
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.89999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1104239490455515,
+          "type": "pedestrian",
+          "vx": -0.0546664644333624,
+          "vy": -0.09594282771093668,
+          "x": 0.015559458885584507,
+          "y": 3.993767710087196,
+          "yaw": -2.0887000486847076
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 9.99999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.22600048376223245,
+          "type": "pedestrian",
+          "vx": -0.20097885533738583,
+          "vy": 0.10336207412797613,
+          "x": -0.004538426648154077,
+          "y": 4.004103917499994,
+          "yaw": 2.6665759164659746
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.09999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.08341860426402714,
+          "type": "pedestrian",
+          "vx": 0.08240657670310889,
+          "vy": 0.012954522508876937,
+          "x": 0.0037022310221568114,
+          "y": 4.005399369750882,
+          "yaw": 0.15592643760360822
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.19999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.0966339557497383,
+          "type": "pedestrian",
+          "vx": -0.004586213965757757,
+          "vy": -0.09652506433721073,
+          "x": 0.0032436096255810355,
+          "y": 3.995746863317161,
+          "yaw": -1.61827381394251
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.29999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.20982448450113203,
+          "type": "pedestrian",
+          "vx": -0.0808684110282679,
+          "vy": 0.19361460273938255,
+          "x": -0.004843231477245756,
+          "y": 4.015108323591099,
+          "yaw": 1.9664482094750269
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.399999999999979
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.07556514006917824,
+          "type": "pedestrian",
+          "vx": 0.07350844149806991,
+          "vy": 0.01750998064531653,
+          "x": 0.002507612672561236,
+          "y": 4.016859321655631,
+          "yaw": 0.2338457944492216
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.499999999999979
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1592191392132017,
+          "type": "pedestrian",
+          "vx": 0.08845540789999473,
+          "vy": -0.13238721654691005,
+          "x": 0.01135315346256071,
+          "y": 4.00362060000094,
+          "yaw": -0.9817628596679693
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.599999999999978
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.12768607432750342,
+          "type": "pedestrian",
+          "vx": -0.09258484712402434,
+          "vy": -0.08793053883713992,
+          "x": 0.002094668750158275,
+          "y": 3.994827546117226,
+          "yaw": -2.3819722226573727
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.699999999999978
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2336337921306208,
+          "type": "pedestrian",
+          "vx": -0.0981487394865565,
+          "vy": 0.21201786189501626,
+          "x": -0.007720205198497376,
+          "y": 4.0160293323067275,
+          "yaw": 2.004347988078591
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.799999999999978
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.10091338591081207,
+          "type": "pedestrian",
+          "vx": 0.09052092193383451,
+          "vy": 0.0446035217021383,
+          "x": 0.0013318869948860754,
+          "y": 4.020489684476941,
+          "yaw": 0.4578249160430519
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.899999999999977
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1659639234041159,
+          "type": "pedestrian",
+          "vx": 0.12172012819198387,
+          "vy": -0.11281947644185494,
+          "x": 0.013503899814084463,
+          "y": 4.009207736832756,
+          "yaw": -0.7474669037285004
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 10.999999999999977
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.13930402043739032,
+          "type": "pedestrian",
+          "vx": -0.03571321926836575,
+          "vy": -0.1346483422828164,
+          "x": 0.009932577887247888,
+          "y": 3.995742902604474,
+          "yaw": -1.8300600022688143
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.099999999999977
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1995001895417231,
+          "type": "pedestrian",
+          "vx": -0.1837000013979524,
+          "vy": 0.07781153586439304,
+          "x": -0.008437422252547351,
+          "y": 4.003524056190914,
+          "yaw": 2.7409258845414852
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.199999999999976
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.13158429237688068,
+          "type": "pedestrian",
+          "vx": 0.11589895352809698,
+          "vy": 0.0623045630063837,
+          "x": 0.003152473100262348,
+          "y": 4.009754512491552,
+          "yaw": 0.4932550693417877
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.299999999999976
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.12131039933821955,
+          "type": "pedestrian",
+          "vx": 0.0840277525811085,
+          "vy": -0.08749599867288968,
+          "x": 0.0115552483583732,
+          "y": 4.001004912624263,
+          "yaw": -0.8056156173085832
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.399999999999975
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.10651296519891384,
+          "type": "pedestrian",
+          "vx": -0.10651289464594624,
+          "vy": 0.00012259529595834429,
+          "x": 0.0009039588937785753,
+          "y": 4.001017172153859,
+          "yaw": 3.1404416639163957
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.499999999999975
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1998496098277912,
+          "type": "pedestrian",
+          "vx": -0.17935514219809012,
+          "vy": -0.08815667595493407,
+          "x": -0.01703155532603044,
+          "y": 3.992201504558366,
+          "yaw": -2.684751865365035
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.599999999999975
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.10456519959224242,
+          "type": "pedestrian",
+          "vx": 0.07163367994979097,
+          "vy": 0.07617412200095522,
+          "x": -0.009868187331051341,
+          "y": 3.9998189167584615,
+          "yaw": 0.8161070612643542
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.699999999999974
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.39313225971719473,
+          "type": "pedestrian",
+          "vx": 0.36075217529202436,
+          "vy": 0.15623969294779216,
+          "x": 0.0262070301981511,
+          "y": 4.015442886053241,
+          "yaw": 0.40870652550533376
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.799999999999974
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.17428878857793836,
+          "type": "pedestrian",
+          "vx": 0.1469920047832565,
+          "vy": 0.09364791697504218,
+          "x": 0.04090623067647675,
+          "y": 4.024807677750745,
+          "yaw": 0.5672498249965744
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.899999999999974
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.04643265169259463,
+          "type": "pedestrian",
+          "vx": -0.02255028726335026,
+          "vy": 0.040589107991506716,
+          "x": 0.038651201950141725,
+          "y": 4.028866588549896,
+          "yaw": 2.077909568897491
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 11.999999999999973
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.14687364566740846,
+          "type": "pedestrian",
+          "vx": -0.14536473100938213,
+          "vy": -0.02099911355761075,
+          "x": 0.02411472884920351,
+          "y": 4.026766677194135,
+          "yaw": -2.998127009068081
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.099999999999973
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2364454007006803,
+          "type": "pedestrian",
+          "vx": -0.21202842577909087,
+          "vy": -0.10464403554023427,
+          "x": 0.0029118862712944234,
+          "y": 4.016302273640111,
+          "yaw": -2.6831281835351044
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.199999999999973
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2720301740592673,
+          "type": "pedestrian",
+          "vx": -0.14685116079863647,
+          "vy": -0.22898723145801886,
+          "x": -0.011773229808569225,
+          "y": 3.993403550494309,
+          "yaw": -2.1410363245647224
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.299999999999972
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.0908038585713767,
+          "type": "pedestrian",
+          "vx": 0.08318267919393288,
+          "vy": -0.03641404418036848,
+          "x": -0.003454961889175937,
+          "y": 3.989762146076272,
+          "yaw": -0.4126285951496499
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.399999999999972
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3095168282297823,
+          "type": "pedestrian",
+          "vx": 0.19103563223003195,
+          "vy": 0.24352834368076454,
+          "x": 0.01564860133382726,
+          "y": 4.014114980444349,
+          "yaw": 0.9056097230042752
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.499999999999972
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1309781384081662,
+          "type": "pedestrian",
+          "vx": 0.03972769944501242,
+          "vy": 0.12480778276083387,
+          "x": 0.0196213712783285,
+          "y": 4.026595758720433,
+          "yaw": 1.2626261766263034
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.599999999999971
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.04590489563733793,
+          "type": "pedestrian",
+          "vx": -0.04582413327116032,
+          "vy": -0.0027218106880943504,
+          "x": 0.015038957951212469,
+          "y": 4.026323577651623,
+          "yaw": -3.0822654735108723
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.69999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15044653463936897,
+          "type": "pedestrian",
+          "vx": -0.09086530189279829,
+          "vy": -0.1199068667630235,
+          "x": 0.00595242776193264,
+          "y": 4.014332890975321,
+          "yaw": -2.2192701293191806
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.79999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.24759599362803966,
+          "type": "pedestrian",
+          "vx": -0.09970483763859542,
+          "vy": -0.2266334516617474,
+          "x": -0.004018056001926902,
+          "y": 3.991669545809146,
+          "yaw": -1.9852518856353591
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.89999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.05663007144019597,
+          "type": "pedestrian",
+          "vx": 0.04233926941892857,
+          "vy": 0.037607861630157585,
+          "x": 0.00021587093996595485,
+          "y": 3.9954303319721616,
+          "yaw": 0.726285404407705
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 12.99999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.34510550583110494,
+          "type": "pedestrian",
+          "vx": 0.08422932946330983,
+          "vy": 0.3346688366327286,
+          "x": 0.008638803886296939,
+          "y": 4.028897215635435,
+          "yaw": 1.3242374598870446
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.09999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.1433444627824455,
+          "type": "pedestrian",
+          "vx": 0.06338877168709328,
+          "vy": 0.12856709779095687,
+          "x": 0.014977681055006267,
+          "y": 4.04175392541453,
+          "yaw": 1.1127318928077545
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.199999999999969
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.047178908856236046,
+          "type": "pedestrian",
+          "vx": 0.03419787734236664,
+          "vy": -0.032501609593087455,
+          "x": 0.01839746878924293,
+          "y": 4.038503764455221,
+          "yaw": -0.7599721477597344
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.299999999999969
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15248409586741887,
+          "type": "pedestrian",
+          "vx": -0.011495618617236823,
+          "vy": -0.1520501570045596,
+          "x": 0.01724790692751925,
+          "y": 4.023298748754765,
+          "yaw": -1.6462568901693797
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.399999999999968
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.24023356315303068,
+          "type": "pedestrian",
+          "vx": -0.08706606541223025,
+          "vy": -0.22390101634167367,
+          "x": 0.008541300386296224,
+          "y": 4.000908647120598,
+          "yaw": -1.9416621964078664
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.499999999999968
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2681806481482058,
+          "type": "pedestrian",
+          "vx": -0.2429638791555909,
+          "vy": -0.11353155273693374,
+          "x": -0.015755087529262864,
+          "y": 3.9895554918469047,
+          "yaw": -2.7044640188976916
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.599999999999968
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.07223935177540064,
+          "type": "pedestrian",
+          "vx": -0.007125121726192674,
+          "vy": 0.07188711000810241,
+          "x": -0.01646759970188213,
+          "y": 3.996744202847715,
+          "yaw": 1.6695890896264989
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.699999999999967
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3280360034914326,
+          "type": "pedestrian",
+          "vx": 0.2704990664607609,
+          "vy": 0.18557444498229828,
+          "x": 0.010582306944193959,
+          "y": 4.015301647345945,
+          "yaw": 0.6012984454105261
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.799999999999967
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15087092370350458,
+          "type": "pedestrian",
+          "vx": 0.1449363018121171,
+          "vy": 0.04189873549614115,
+          "x": 0.02507593712540567,
+          "y": 4.019491520895559,
+          "yaw": 0.2814120811665335
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.899999999999967
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.02476950242177741,
+          "type": "pedestrian",
+          "vx": -0.00847222558757102,
+          "vy": -0.02327551597313675,
+          "x": 0.02422871456664857,
+          "y": 4.017163969298245,
+          "yaw": -1.919886100046668
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 13.999999999999966
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15288405772856956,
+          "type": "pedestrian",
+          "vx": -0.13750571174113368,
+          "vy": -0.06682600052462245,
+          "x": 0.010478143392535201,
+          "y": 4.010481369245783,
+          "yaw": -2.6892180860256776
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.099999999999966
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.25205846550927063,
+          "type": "pedestrian",
+          "vx": -0.21453188941458817,
+          "vy": -0.13232361262864267,
+          "x": -0.010975045548923618,
+          "y": 3.9972490079829184,
+          "yaw": -2.5889105511369834
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.199999999999966
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.05225681972949347,
+          "type": "pedestrian",
+          "vx": 0.05197461040730966,
+          "vy": 0.005423567207028607,
+          "x": -0.005777584508192651,
+          "y": 3.9977913647036214,
+          "yaw": 0.10397401857783625
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.299999999999965
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.3476307092685122,
+          "type": "pedestrian",
+          "vx": 0.30576274286648913,
+          "vy": 0.16539726449155712,
+          "x": 0.024798689778456263,
+          "y": 4.014331091152777,
+          "yaw": 0.49585561152231394
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.399999999999965
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.14478654991145481,
+          "type": "pedestrian",
+          "vx": 0.10198814420491259,
+          "vy": 0.10276946762973987,
+          "x": 0.034997504198947524,
+          "y": 4.024608037915751,
+          "yaw": 0.7892139904412405
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.499999999999964
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.060459597731336544,
+          "type": "pedestrian",
+          "vx": -0.049705323154050574,
+          "vy": 0.034420107611488365,
+          "x": 0.030026971883542468,
+          "y": 4.0280500486769,
+          "yaw": 2.5359292698192952
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.599999999999964
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.15709934358288907,
+          "type": "pedestrian",
+          "vx": -0.15022358062100483,
+          "vy": -0.045968245339354535,
+          "x": 0.015004613821441984,
+          "y": 4.023453224142965,
+          "yaw": -2.8446414392042856
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.699999999999964
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.23677328064312053,
+          "type": "pedestrian",
+          "vx": -0.18460885604162475,
+          "vy": -0.1482604353747438,
+          "x": -0.003456271782720493,
+          "y": 4.00862718060549,
+          "yaw": -2.464960823085812
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.799999999999963
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": true,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "crossing",
+          "speed": 0.2503036961387615,
+          "type": "pedestrian",
+          "vx": 0.006654967744723045,
+          "vy": -0.25021521077872577,
+          "x": -0.0027907750082481883,
+          "y": 3.9836056595276177,
+          "yaw": -1.5442056205370434
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 0.0,
+      "ego_vx": 0.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.8649999999999967,
+      "ego_y": 0.0,
+      "time": 14.899999999999963
+    }
+  ],
+  "metrics": {
+    "average_predict_latency_us": 0.0,
+    "average_update_latency_us": 2.571333333333331,
+    "collision_count": 0,
+    "crossing_completions": 1,
+    "hesitation_events": 0,
+    "minimum_clearance": 3.5827955187927993,
+    "speed_consistency": 0.0,
+    "time_to_first_conflict": 0.0,
+    "total_agents_simulated": 1,
+    "total_hesitation_time": 0.0,
+    "total_steps": 150,
+    "trajectory_smoothness": 0.0,
+    "yielding_events": 0
+  },
+  "scenario_name": "crosswalk_yield_ego_slows",
+  "time_step": 0.1
+}

@@ -1,0 +1,2182 @@
+{
+  "duration": 9.0,
+  "frames": [
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.079215610874228,
+          "type": "cyclist",
+          "vx": 4.0,
+          "vy": -0.8,
+          "x": 0.4,
+          "y": -0.08000000000000002,
+          "yaw": -0.19739555984988078
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -6.0,
+      "ego_y": 1.0,
+      "time": 0.0
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.250571055286267,
+          "type": "cyclist",
+          "vx": 3.999997078175247,
+          "vy": -1.4378378457346617,
+          "x": 0.7999997078175247,
+          "y": -0.22378378457346618,
+          "yaw": -0.34507720859287744
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -5.3,
+      "ego_y": 1.0,
+      "time": 0.1
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.4474117577898635,
+          "type": "cyclist",
+          "vx": 3.999974169870222,
+          "vy": -1.9441393941018101,
+          "x": 1.199997124804547,
+          "y": -0.4181977239836472,
+          "yaw": -0.4524157406138285
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -4.6,
+      "ego_y": 1.0,
+      "time": 0.2
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.635954234302781,
+          "type": "cyclist",
+          "vx": 3.999895008326043,
+          "vy": -2.343696137496985,
+          "x": 1.5999866256371513,
+          "y": -0.6525673377333456,
+          "yaw": -0.530016676295532
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -3.8999999999999995,
+      "ego_y": 1.0,
+      "time": 0.30000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.445908620012465,
+          "type": "cyclist",
+          "vx": 4.039704900145692,
+          "vy": -1.8565795908713492,
+          "x": 2.0039571156517204,
+          "y": -0.8382252968204805,
+          "yaw": -0.43079449152468396
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -3.1999999999999993,
+      "ego_y": 1.0,
+      "time": 0.4
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.325714341828076,
+          "type": "cyclist",
+          "vx": 4.071405579246614,
+          "vy": -1.4613217224063455,
+          "x": 2.411097673576382,
+          "y": -0.9843574690611151,
+          "yaw": -0.3446019530599
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -2.499999999999999,
+      "ego_y": 1.0,
+      "time": 0.5
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.252419740144211,
+          "type": "cyclist",
+          "vx": 4.096615739169778,
+          "vy": -1.1405319513080812,
+          "x": 2.82075924749336,
+          "y": -1.0984106641919231,
+          "yaw": -0.27153213989269415
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -1.799999999999999,
+      "ego_y": 1.0,
+      "time": 0.6
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.2096720404265895,
+          "type": "cyclist",
+          "vx": 4.116640087238602,
+          "vy": -0.8801210599056908,
+          "x": 3.23242325621722,
+          "y": -1.1864227701824923,
+          "yaw": -0.2106250427932178
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -1.0999999999999988,
+      "ego_y": 1.0,
+      "time": 0.7
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.186275974904784,
+          "type": "cyclist",
+          "vx": 4.132527409800477,
+          "vy": -0.668673122917889,
+          "x": 3.6456759971972676,
+          "y": -1.2532900824742812,
+          "yaw": -0.16041695649114807
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": -0.3999999999999987,
+      "ego_y": 1.0,
+      "time": 0.7999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.174800213681676,
+          "type": "cyclist",
+          "vx": 4.145118853348439,
+          "vy": -0.49693713462760297,
+          "x": 4.060187882532111,
+          "y": -1.3029837959370414,
+          "yaw": -0.11931545253630792
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 0.3000000000000014,
+      "ego_y": 1.0,
+      "time": 0.8999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.1704316117548395,
+          "type": "cyclist",
+          "vx": 4.155087725530716,
+          "vy": -0.3574154745783212,
+          "x": 4.475696655085183,
+          "y": -1.3387253433948736,
+          "yaw": -0.08580753488329387
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 1.0000000000000013,
+      "ego_y": 1.0,
+      "time": 0.9999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.170118412875058,
+          "type": "cyclist",
+          "vx": 4.162972084529057,
+          "vy": -0.24403073747252169,
+          "x": 4.891993863538088,
+          "y": -1.3631284171421258,
+          "yaw": -0.058552349680401884
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 1.7000000000000015,
+      "ego_y": 1.0,
+      "time": 1.0999999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.171965910273124,
+          "type": "cyclist",
+          "vx": 4.169201280329326,
+          "vy": -0.15185598632045766,
+          "x": 5.308913991571021,
+          "y": -1.3783140157741716,
+          "yaw": -0.03640718593305847
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 2.4000000000000017,
+      "ego_y": 1.0,
+      "time": 1.2
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.174825715681205,
+          "type": "cyclist",
+          "vx": 4.174117476677112,
+          "vy": -0.07689634069180432,
+          "x": 5.726325739238733,
+          "y": -1.386003649843352,
+          "yaw": -0.01842009573291266
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 3.100000000000002,
+      "ego_y": 1.0,
+      "time": 1.3
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.178023342118841,
+          "type": "cyclist",
+          "vx": 4.177993041137252,
+          "vy": -0.015912117979566556,
+          "x": 6.1441250433524575,
+          "y": -1.3875948616413085,
+          "yaw": -0.0038085369908405576
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 3.800000000000002,
+      "ego_y": 1.0,
+      "time": 1.4000000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.18118056397177,
+          "type": "cyclist",
+          "vx": 4.181044555385276,
+          "vy": 0.03372438907419809,
+          "x": 6.562229498890985,
+          "y": -1.3842224227338886,
+          "yaw": 0.008065845096554636
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 4.500000000000002,
+      "ego_y": 1.0,
+      "time": 1.5000000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.1841010737764455,
+          "type": "cyclist",
+          "vx": 4.183444074981347,
+          "vy": 0.07414490596572595,
+          "x": 6.98057390638912,
+          "y": -1.3768079321373161,
+          "yaw": 0.01772155732207637
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 5.200000000000002,
+      "ego_y": 1.0,
+      "time": 1.6000000000000003
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.18669771367358,
+          "type": "cyclist",
+          "vx": 4.185328159923245,
+          "vy": 0.10707912697204533,
+          "x": 7.399106722381444,
+          "y": -1.3661000194401116,
+          "yaw": 0.025578824109623113
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 5.900000000000002,
+      "ego_y": 1.0,
+      "time": 1.7000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.188946699122263,
+          "type": "cyclist",
+          "vx": 4.186805104561144,
+          "vy": 0.13393081985878832,
+          "x": 7.817787232837558,
+          "y": -1.3527069374542329,
+          "yaw": 0.03197788325928205
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 6.600000000000002,
+      "ego_y": 1.0,
+      "time": 1.8000000000000005
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.190859209305178,
+          "type": "cyclist",
+          "vx": 4.187960717117632,
+          "vy": 0.1558394818317512,
+          "x": 8.236583304549322,
+          "y": -1.3371229892710577,
+          "yaw": 0.03719414357507185
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 7.3000000000000025,
+      "ego_y": 1.0,
+      "time": 1.9000000000000006
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.192464059812352,
+          "type": "cyclist",
+          "vx": 4.188862933658789,
+          "vy": 0.17373029625759198,
+          "x": 8.655469597915202,
+          "y": -1.3197499596452984,
+          "yaw": 0.041450577245441836
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 8.000000000000002,
+      "ego_y": 1.0,
+      "time": 2.0000000000000004
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.153838138078987,
+          "type": "cyclist",
+          "vx": 4.149565497269733,
+          "vy": 0.18835461562726952,
+          "x": 9.070426147642175,
+          "y": -1.3009144980825715,
+          "yaw": 0.04536027079288694
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 8.700000000000001,
+      "ego_y": 1.0,
+      "time": 2.1000000000000005
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.122980421675236,
+          "type": "cyclist",
+          "vx": 4.118111476227301,
+          "vy": 0.20031332177944042,
+          "x": 9.482237295264905,
+          "y": -1.2808831659046276,
+          "yaw": 0.04860372605739601
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 9.4,
+      "ego_y": 1.0,
+      "time": 2.2000000000000006
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.09832353337753,
+          "type": "cyclist",
+          "vx": 4.092934820072102,
+          "vy": 0.2100960325123604,
+          "x": 9.891530777272116,
+          "y": -1.2598735626533915,
+          "yaw": 0.05128637634498068
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 10.1,
+      "ego_y": 1.0,
+      "time": 2.3000000000000007
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.078617872899023,
+          "type": "cyclist",
+          "vx": 4.072782260537009,
+          "vy": 0.21810183719171644,
+          "x": 10.298809003325818,
+          "y": -1.23806337893422,
+          "yaw": 0.05349996549687787
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 10.799999999999999,
+      "ego_y": 1.0,
+      "time": 2.400000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.062866755594435,
+          "type": "cyclist",
+          "vx": 4.056650822079818,
+          "vy": 0.2246561404315191,
+          "x": 10.7044740855338,
+          "y": -1.215597764891068,
+          "yaw": 0.055323197655296995
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 11.499999999999998,
+      "ego_y": 1.0,
+      "time": 2.500000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.050274900033016,
+          "type": "cyclist",
+          "vx": 4.0437378208603425,
+          "vy": 0.23002435084378853,
+          "x": 11.108847867619835,
+          "y": -1.1925953298066891,
+          "yaw": 0.05682285483142324
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 12.199999999999998,
+      "ego_y": 1.0,
+      "time": 2.600000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.040207495713875,
+          "type": "cyclist",
+          "vx": 4.033400855424148,
+          "vy": 0.23442301057347947,
+          "x": 11.512187953162249,
+          "y": -1.1691530287493412,
+          "yaw": 0.058055123588778935
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 12.899999999999997,
+      "ego_y": 1.0,
+      "time": 2.700000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.032157657108653,
+          "type": "cyclist",
+          "vx": 4.025125791758216,
+          "vy": 0.23802884762718754,
+          "x": 11.91470053233807,
+          "y": -1.1453501439866225,
+          "yaw": 0.05906696471176355
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 13.599999999999996,
+      "ego_y": 1.0,
+      "time": 2.800000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.0257205282149915,
+          "type": "cyclist",
+          "vx": 4.01850114482656,
+          "vy": 0.24098614134264287,
+          "x": 12.316550646820726,
+          "y": -1.1212515298523582,
+          "yaw": 0.059897426490801375
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 14.299999999999995,
+      "ego_y": 1.0,
+      "time": 2.9000000000000012
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.0205726647671725,
+          "type": "cyclist",
+          "vx": 4.013197578204001,
+          "vy": 0.24341271735582143,
+          "x": 12.717870404641126,
+          "y": -1.096910258116776,
+          "yaw": 0.06057884799827664
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 14.999999999999995,
+      "ego_y": 1.0,
+      "time": 3.0000000000000013
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.016455608039901,
+          "type": "cyclist",
+          "vx": 4.008951499013398,
+          "vy": 0.24540482862688945,
+          "x": 13.118765554542465,
+          "y": -1.072369775254087,
+          "yaw": 0.06113792861364205
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 15.699999999999994,
+      "ego_y": 1.0,
+      "time": 3.1000000000000014
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.013162790476316,
+          "type": "cyclist",
+          "vx": 4.005551929834333,
+          "vy": 0.24704113071329603,
+          "x": 13.519320747525898,
+          "y": -1.0476656621827574,
+          "yaw": 0.06159665860742242
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 16.399999999999995,
+      "ego_y": 1.0,
+      "time": 3.2000000000000015
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.010529091891497,
+          "type": "cyclist",
+          "vx": 4.002830002822847,
+          "vy": 0.24838592031208404,
+          "x": 13.919603747808182,
+          "y": -1.022827070151549,
+          "yaw": 0.0619731163883242
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 17.099999999999994,
+      "ego_y": 1.0,
+      "time": 3.3000000000000016
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.008422505905874,
+          "type": "cyclist",
+          "vx": 4.000650552145302,
+          "vy": 0.24949177435782585,
+          "x": 14.319668803022712,
+          "y": -0.9978778927157663,
+          "yaw": 0.06228214370356932
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 17.799999999999994,
+      "ego_y": 1.0,
+      "time": 3.4000000000000017
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.0067374875811925,
+          "type": "cyclist",
+          "vx": 3.9989053855285257,
+          "vy": 0.25040170123103506,
+          "x": 14.719559341575565,
+          "y": -0.9728377225926628,
+          "yaw": 0.06253591253303949
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 18.499999999999993,
+      "ego_y": 1.0,
+      "time": 3.5000000000000018
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "evading",
+          "speed": 4.00538964128063,
+          "type": "cyclist",
+          "vx": 3.997507899497022,
+          "vy": 0.2511508947566678,
+          "x": 15.119310131525268,
+          "y": -0.947722633116996,
+          "yaw": 0.06274439791064045
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 19.199999999999992,
+      "ego_y": 1.0,
+      "time": 3.600000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.004311477506385,
+          "type": "cyclist",
+          "vx": 3.9963887698919707,
+          "vy": 0.2517681647284076,
+          "x": 15.518949008514465,
+          "y": -0.9225458166441552,
+          "yaw": 0.06291577028601217
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 19.89999999999999,
+      "ego_y": 1.0,
+      "time": 3.700000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.003449022762362,
+          "type": "cyclist",
+          "vx": 3.9954925028945922,
+          "vy": 0.25227710393536495,
+          "x": 15.918498258803924,
+          "y": -0.8973181062506188,
+          "yaw": 0.06305671984747142
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 20.59999999999999,
+      "ego_y": 1.0,
+      "time": 3.800000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.002759110387401,
+          "type": "cyclist",
+          "vx": 3.9947746746865036,
+          "vy": 0.2526970404905436,
+          "x": 16.317975726272575,
+          "y": -0.8720484022015644,
+          "yaw": 0.06317272379795479
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 21.29999999999999,
+      "ego_y": 1.0,
+      "time": 3.900000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.0022072151925565,
+          "type": "cyclist",
+          "vx": 3.994199722214691,
+          "vy": 0.25304381517721863,
+          "x": 16.717395698494045,
+          "y": -0.8467440206838426,
+          "yaw": 0.06326826610844229
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 21.99999999999999,
+      "ego_y": 1.0,
+      "time": 4.000000000000002
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.001765722490022,
+          "type": "cyclist",
+          "vx": 3.9937391750027493,
+          "vy": 0.25333041614549445,
+          "x": 17.11676961599432,
+          "y": -0.8214109790692932,
+          "yaw": 0.06334701787858818
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 22.69999999999999,
+      "ego_y": 1.0,
+      "time": 4.100000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.0014125441991935,
+          "type": "cyclist",
+          "vx": 3.993370239934467,
+          "vy": 0.2535674972870173,
+          "x": 17.516106639987765,
+          "y": -0.7960542293405914,
+          "yaw": 0.06341198516747223
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 23.399999999999988,
+      "ego_y": 1.0,
+      "time": 4.200000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.001130012322539,
+          "type": "cyclist",
+          "vx": 3.9930746685278375,
+          "vy": 0.25376380173197544,
+          "x": 17.915414106840547,
+          "y": -0.7706778491673939,
+          "yaw": 0.06346563004026043
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 24.099999999999987,
+      "ego_y": 1.0,
+      "time": 4.300000000000001
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000903994122052,
+          "type": "cyclist",
+          "vx": 3.992837850294914,
+          "vy": 0.25392650793897414,
+          "x": 18.31469789187004,
+          "y": -0.7452851983734965,
+          "yaw": 0.06350996961124362
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 24.799999999999986,
+      "ego_y": 1.0,
+      "time": 4.4
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000723184525521,
+          "type": "cyclist",
+          "vx": 3.992648087047992,
+          "vy": 0.25406151261463,
+          "x": 18.71396270057484,
+          "y": -0.7198790471120335,
+          "yaw": 0.06354665704159897
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 25.499999999999986,
+      "ego_y": 1.0,
+      "time": 4.5
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000578540229247,
+          "type": "cyclist",
+          "vx": 3.992496012027315,
+          "vy": 0.2541736620674083,
+          "x": 19.113212301777573,
+          "y": -0.6944616809052927,
+          "yaw": 0.06357704775746484
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 26.199999999999985,
+      "ego_y": 1.0,
+      "time": 4.6
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000462827099409,
+          "type": "cyclist",
+          "vx": 3.992374124939485,
+          "vy": 0.2542669414569552,
+          "x": 19.512449714271522,
+          "y": -0.6690349867595972,
+          "yaw": 0.0636022535748072
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 26.899999999999984,
+      "ego_y": 1.0,
+      "time": 4.699999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.0003702581731515,
+          "type": "cyclist",
+          "vx": 3.992276419768819,
+          "vy": 0.2543446296546992,
+          "x": 19.911677356248404,
+          "y": -0.6436005237941272,
+          "yaw": 0.06362318693635295
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 27.599999999999984,
+      "ego_y": 1.0,
+      "time": 4.799999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000296204113216,
+          "type": "cyclist",
+          "vx": 3.9921980868438935,
+          "vy": 0.2544094260096512,
+          "x": 20.310897164932793,
+          "y": -0.6181595811931622,
+          "yaw": 0.06364059706785687
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 28.299999999999983,
+      "ego_y": 1.0,
+      "time": 4.899999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000236961607776,
+          "type": "cyclist",
+          "vx": 3.99213527433877,
+          "vy": 0.2544635541548668,
+          "x": 20.71011069236667,
+          "y": -0.5927132257776755,
+          "yaw": 0.06365509953293624
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 28.999999999999982,
+      "ego_y": 1.0,
+      "time": 4.999999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000189568114649,
+          "type": "cyclist",
+          "vx": 3.992084897347325,
+          "vy": 0.2545088470459512,
+          "x": 21.1093191821014,
+          "y": -0.5672623410730804,
+          "yaw": 0.06366720039608721
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 29.69999999999998,
+      "ego_y": 1.0,
+      "time": 5.099999999999998
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000151653673049,
+          "type": "cyclist",
+          "vx": 3.9920444850370607,
+          "vy": 0.25454681665347023,
+          "x": 21.508523630605108,
+          "y": -0.5418076594077333,
+          "yaw": 0.06367731598235626
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 30.39999999999998,
+      "ego_y": 1.0,
+      "time": 5.1999999999999975
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000121322364058,
+          "type": "cyclist",
+          "vx": 3.9920120582839322,
+          "vy": 0.25457871110378394,
+          "x": 21.907724836433502,
+          "y": -0.5163497882973549,
+          "yaw": 0.06368578904106496
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 31.09999999999998,
+      "ego_y": 1.0,
+      "time": 5.299999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000097057486474,
+          "type": "cyclist",
+          "vx": 3.9919860317064093,
+          "vy": 0.2546055615513168,
+          "x": 22.306923439604144,
+          "y": -0.49088923214222324,
+          "yaw": 0.06369290197290965
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 31.79999999999998,
+      "ego_y": 1.0,
+      "time": 5.399999999999997
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000077645702539,
+          "type": "cyclist",
+          "vx": 3.9919651352308545,
+          "vy": 0.25462822064820584,
+          "x": 22.70611995312723,
+          "y": -0.46542641007740265,
+          "yaw": 0.06369888765880008
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 32.49999999999998,
+      "ego_y": 1.0,
+      "time": 5.4999999999999964
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.00006211635795,
+          "type": "cyclist",
+          "vx": 3.991948351291779,
+          "vy": 0.25464739413723875,
+          "x": 23.10531478825641,
+          "y": -0.43996167066367875,
+          "yaw": 0.06370393833009318
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 33.19999999999998,
+      "ego_y": 1.0,
+      "time": 5.599999999999996
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000049692940184,
+          "type": "cyclist",
+          "vx": 3.991934864548047,
+          "vy": 0.25466366681689384,
+          "x": 23.504508274711217,
+          "y": -0.41449530398198936,
+          "yaw": 0.06370821283941408
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 33.899999999999984,
+      "ego_y": 1.0,
+      "time": 5.699999999999996
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000039754246742,
+          "type": "cyclist",
+          "vx": 3.9919240216183507,
+          "vy": 0.2546775239017195,
+          "x": 23.90370067687305,
+          "y": -0.3890275515918174,
+          "yaw": 0.0637118426257621
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 34.59999999999999,
+      "ego_y": 1.0,
+      "time": 5.799999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000031803320811,
+          "type": "cyclist",
+          "vx": 3.991915298837245,
+          "vy": 0.25468936861809666,
+          "x": 24.302892206756773,
+          "y": -0.3635586147300077,
+          "yaw": 0.06371493661442033
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 35.29999999999999,
+      "ego_y": 1.0,
+      "time": 5.899999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000025442600525,
+          "type": "cyclist",
+          "vx": 3.9919082764315084,
+          "vy": 0.2546995367274055,
+          "x": 24.702083034399923,
+          "y": -0.3380886610572672,
+          "yaw": 0.0637175852492139
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 35.99999999999999,
+      "ego_y": 1.0,
+      "time": 5.999999999999995
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.0000203540388855,
+          "type": "cyclist",
+          "vx": 3.9919026178353594,
+          "vy": 0.25470830855033444,
+          "x": 25.101273296183457,
+          "y": -0.31261783020223377,
+          "yaw": 0.06371986382027406
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 36.699999999999996,
+      "ego_y": 1.0,
+      "time": 6.099999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000016283200016,
+          "type": "cyclist",
+          "vx": 3.9918980531179074,
+          "vy": 0.2547159189739316,
+          "x": 25.50046310149525,
+          "y": -0.2871462383048406,
+          "yaw": 0.06372183522355117
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 37.4,
+      "ego_y": 1.0,
+      "time": 6.199999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000013026536427,
+          "type": "cyclist",
+          "vx": 3.9918943656997,
+          "vy": 0.2547225658556667,
+          "x": 25.89965253806522,
+          "y": -0.2616739817192739,
+          "yaw": 0.06372355226836805
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 38.1,
+      "ego_y": 1.0,
+      "time": 6.299999999999994
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000010421210964,
+          "type": "cyclist",
+          "vx": 3.991891381697139,
+          "vy": 0.2547284171984387,
+          "x": 26.298841676234932,
+          "y": -0.23620113999943004,
+          "yaw": 0.06372505963672145
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 38.800000000000004,
+      "ego_y": 1.0,
+      "time": 6.399999999999993
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000008336954493,
+          "type": "cyclist",
+          "vx": 3.9918889613612953,
+          "vy": 0.2547336174659451,
+          "x": 26.698030572371064,
+          "y": -0.21072777825283553,
+          "yaw": 0.0637263955949164
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 39.50000000000001,
+      "ego_y": 1.0,
+      "time": 6.499999999999993
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000006669552113,
+          "type": "cyclist",
+          "vx": 3.9918869921761586,
+          "vy": 0.2547382934624652,
+          "x": 27.097219271588678,
+          "y": -0.18525394890658903,
+          "yaw": 0.06372759357020612
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 40.20000000000001,
+      "ego_y": 1.0,
+      "time": 6.5999999999999925
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000005335632182,
+          "type": "cyclist",
+          "vx": 3.9918853832518932,
+          "vy": 0.2547425603738287,
+          "x": 27.496407809913865,
+          "y": -0.15977969286920615,
+          "yaw": 0.06372868374709607
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 40.90000000000001,
+      "ego_y": 1.0,
+      "time": 6.699999999999992
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000004268497566,
+          "type": "cyclist",
+          "vx": 3.991884060685431,
+          "vy": 0.2547465290133283,
+          "x": 27.89559621598241,
+          "y": -0.13430503996787332,
+          "yaw": 0.06372969494891668
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 41.600000000000016,
+      "ego_y": 1.0,
+      "time": 6.799999999999992
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000003414790642,
+          "type": "cyclist",
+          "vx": 3.991882963537815,
+          "vy": 0.2547503164931369,
+          "x": 28.29478451233619,
+          "y": -0.10883000831855963,
+          "yaw": 0.06373065736424463
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 42.30000000000002,
+      "ego_y": 1.0,
+      "time": 6.8999999999999915
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000002731825291,
+          "type": "cyclist",
+          "vx": 3.9918820399004487,
+          "vy": 0.25475406597349315,
+          "x": 28.693972716326233,
+          "y": -0.08335460172121031,
+          "yaw": 0.06373160753676377
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 43.00000000000002,
+      "ego_y": 1.0,
+      "time": 6.999999999999991
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000002185452353,
+          "type": "cyclist",
+          "vx": 3.99188124179777,
+          "vy": 0.25475799301826646,
+          "x": 29.09316084050601,
+          "y": -0.05787880241938367,
+          "yaw": 0.06373260001175639
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 43.700000000000024,
+      "ego_y": 1.0,
+      "time": 7.099999999999991
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000001748351422,
+          "type": "cyclist",
+          "vx": 3.991880514268977,
+          "vy": 0.25476252984707554,
+          "x": 29.492348891932906,
+          "y": -0.03240254943467611,
+          "yaw": 0.06373374349973153
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 44.40000000000003,
+      "ego_y": 1.0,
+      "time": 7.19999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000001398659775,
+          "type": "cyclist",
+          "vx": 3.9918797489670217,
+          "vy": 0.25476903082427915,
+          "x": 29.891536866829608,
+          "y": -0.006925646352248193,
+          "yaw": 0.06373537762935119
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 45.10000000000003,
+      "ego_y": 1.0,
+      "time": 7.29999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 4.000001118628312,
+          "type": "cyclist",
+          "vx": 3.99187791057453,
+          "vy": 0.25479343809224775,
+          "x": 30.29072465788706,
+          "y": 0.018553697456976583,
+          "yaw": 0.0637414963282634
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 45.80000000000003,
+      "ego_y": 1.0,
+      "time": 7.39999999999999
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 2.4000008949471168,
+          "type": "cyclist",
+          "vx": 2.395126504343432,
+          "vy": 0.15288336710895623,
+          "x": 30.530237308321404,
+          "y": 0.03384203416787221,
+          "yaw": 0.06374454000846151
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 46.500000000000036,
+      "ego_y": 1.0,
+      "time": 7.499999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.1200007159882484,
+          "type": "cyclist",
+          "vx": 1.1177256595740719,
+          "vy": 0.07135091971302811,
+          "x": 30.64200987427881,
+          "y": 0.04097712613917502,
+          "yaw": 0.06374930807439096
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 47.20000000000004,
+      "ego_y": 1.0,
+      "time": 7.599999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 0.09600057312407025,
+          "type": "cyclist",
+          "vx": 0.0958050852776493,
+          "vy": 0.006123371219541082,
+          "x": 30.651590382806575,
+          "y": 0.04158946326112913,
+          "yaw": 0.06382806673764645
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 47.90000000000004,
+      "ego_y": 1.0,
+      "time": 7.699999999999989
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 0.7231995418216167,
+          "type": "cyclist",
+          "vx": -0.7217313080681858,
+          "vy": -0.04605970305138602,
+          "x": 30.579417251999757,
+          "y": 0.03698349295599053,
+          "yaw": -3.077860729369127
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 48.600000000000044,
+      "ego_y": 1.0,
+      "time": 7.799999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.378559633439208,
+          "type": "cyclist",
+          "vx": -1.3757603641589893,
+          "vy": -0.08780708033620532,
+          "x": 30.441841215583857,
+          "y": 0.028202784922369994,
+          "yaw": -3.0778547060350148
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 49.30000000000005,
+      "ego_y": 1.0,
+      "time": 7.899999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.9028477067438014,
+          "type": "cyclist",
+          "vx": -1.898983539912269,
+          "vy": -0.12120606503971412,
+          "x": 30.25194286159263,
+          "y": 0.016082178418398582,
+          "yaw": -3.0778523044043973
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 50.00000000000005,
+      "ego_y": 1.0,
+      "time": 7.999999999999988
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 2.322278165386202,
+          "type": "cyclist",
+          "vx": -2.317561953342725,
+          "vy": -0.1479272451164919,
+          "x": 30.020186666258358,
+          "y": 0.0012894539067493903,
+          "yaw": -3.0778503042127228
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 50.70000000000005,
+      "ego_y": 1.0,
+      "time": 8.099999999999987
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 2.657822531678059,
+          "type": "cyclist",
+          "vx": -2.652422456475276,
+          "vy": -0.16933907488004732,
+          "x": 29.75494442061083,
+          "y": -0.01564445358125534,
+          "yaw": -3.0778360061928067
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 51.400000000000055,
+      "ego_y": 1.0,
+      "time": 8.199999999999987
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.3262580253472447,
+          "type": "cyclist",
+          "vx": -1.3235632390937102,
+          "vy": -0.08450267402714826,
+          "x": 29.62258809670146,
+          "y": -0.02409472098397017,
+          "yaw": -3.0778343563099746
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 52.10000000000006,
+      "ego_y": 1.0,
+      "time": 8.299999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 0.2610064202909778,
+          "type": "cyclist",
+          "vx": -0.26047594357041093,
+          "vy": -0.016632325580466692,
+          "x": 29.596540502344418,
+          "y": -0.025757953542016838,
+          "yaw": -3.077825629272562
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 52.80000000000006,
+      "ego_y": 1.0,
+      "time": 8.399999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 0.5911948637837791,
+          "type": "cyclist",
+          "vx": 0.589993854761083,
+          "vy": 0.03766454975808281,
+          "x": 29.655539887820527,
+          "y": -0.021991498566208557,
+          "yaw": 0.06375237323092883
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 53.500000000000064,
+      "ego_y": 1.0,
+      "time": 8.499999999999986
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.272955891024042,
+          "type": "cyclist",
+          "vx": 1.2703696600413998,
+          "vy": 0.08110257295000317,
+          "x": 29.78257685382467,
+          "y": -0.01388124127120824,
+          "yaw": 0.06375518810282645
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 54.20000000000007,
+      "ego_y": 1.0,
+      "time": 8.599999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.8183647128176763,
+          "type": "cyclist",
+          "vx": 1.8146702547047235,
+          "vy": 0.11585376778682806,
+          "x": 29.96404387929514,
+          "y": -0.0022958644925254335,
+          "yaw": 0.06375634803185064
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 54.90000000000007,
+      "ego_y": 1.0,
+      "time": 8.699999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 2.254691770233568,
+          "type": "cyclist",
+          "vx": 2.250110350575038,
+          "vy": 0.14366067309482797,
+          "x": 30.189054914352642,
+          "y": 0.012070202816957363,
+          "yaw": 0.06375951599643395
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 55.60000000000007,
+      "ego_y": 1.0,
+      "time": 8.799999999999985
+    },
+    {
+      "agents": [
+        {
+          "committed_to_crossing": false,
+          "hesitation": 0.0,
+          "id": 1,
+          "intent": "continuing",
+          "speed": 1.003753416187717,
+          "type": "cyclist",
+          "vx": 1.0017137841595714,
+          "vy": 0.06395635334526176,
+          "x": 30.2892262927686,
+          "y": 0.01846583815148354,
+          "yaw": 0.0637603891875565
+        }
+      ],
+      "ego_decelerating": false,
+      "ego_speed": 7.0,
+      "ego_vx": 7.0,
+      "ego_vy": 0.0,
+      "ego_x": 56.300000000000075,
+      "ego_y": 1.0,
+      "time": 8.899999999999984
+    }
+  ],
+  "metrics": {
+    "average_predict_latency_us": 0.0,
+    "average_update_latency_us": 2.403333333333335,
+    "collision_count": 0,
+    "crossing_completions": 1,
+    "hesitation_events": 0,
+    "minimum_clearance": 2.269468646182295,
+    "speed_consistency": 0.0,
+    "time_to_first_conflict": 0.0,
+    "total_agents_simulated": 1,
+    "total_hesitation_time": 0.0,
+    "total_steps": 90,
+    "trajectory_smoothness": 0.0,
+    "yielding_events": 0
+  },
+  "scenario_name": "cyclist_narrow_pass",
+  "time_step": 0.1
+}
